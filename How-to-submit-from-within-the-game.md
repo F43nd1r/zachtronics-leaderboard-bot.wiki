@@ -24,7 +24,7 @@ Make sure to fill in your submitter name! (without the angle brackets)
 ### Usage
 
 1. Build a valid solution for a puzzle on the [leaderboards](https://zlbb.faendir.com/).
-2. Record a gif for it. Once recording is done you should see an air atom flash for about a second  in the bottom right quarter of your screen.
+2. Record a gif for it. Once recording is done you should see an air atom flash for a few seconds in the bottom right quarter of your screen.
 3. That's it! Your solution was submitted and if it won anything you'll be able to find it on the leaderboards.
 
 **Note:** There is currently no feedback within the game what happened with your submission.  
