@@ -9,14 +9,16 @@
 
 ### Setup
 
-1. Make sure your game is on the latest version (released on or after February 1st 2024). Launch and then close the game once.  
+1. Make sure your game is on the latest version (released on or after February 1st 2024).  
+Launch and then close the game once.  
 **Note:** this means it will not work for modded installs currently, as modding requires an old build.
 2. Locate your game folder
     1. Steam: `C:\Users\<Username>\Documents\My Games\Opus Magnum\<Steam Id>\`
     2. Other: `C:\Users\<Username>\Documents\My Games\Opus Magnum\NonSteamUser\`
 3. Within that folder find and open `config.cfg` with a text editor
-4. Replace `ExternalLeaderboardURLs =` with `ExternalLeaderboardURLs = https://zlbb.faendir.com/om/game-api/<Submitter Name>`.  
-Make sure to fill in your submitter name!
+4. Replace  `ExternalLeaderboardURLs =` with  
+`ExternalLeaderboardURLs = https://zlbb.faendir.com/om/game-api/<Submitter Name>`  
+Make sure to fill in your submitter name! (without the angle brackets)
 5. In the in-game settings, disable `Hermit Mode` if it is enabled.
 
 ### Usage
