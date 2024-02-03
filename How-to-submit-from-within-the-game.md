@@ -9,13 +9,14 @@
 
 ### Setup
 
-1. Locate your game folder
+1. Make sure your game is on the latest version of Opus Magnum
+2. Locate your game folder
     1. Steam: `C:\Users\<Username>\Documents\My Games\Opus Magnum\<Steam Id>\`
-    2. Modded/Other: `C:\Users\<Username>\Documents\My Games\Opus Magnum\NonSteamUser\`
-2. Within that folder find and open `config.cfg` with a text editor
-3. Replace `ExternalLeaderboardURLs =` with `ExternalLeaderboardURLs = https://zlbb.faendir.com/om/game-api/<Submitter Name>`.  
+    2. Other: `C:\Users\<Username>\Documents\My Games\Opus Magnum\NonSteamUser\`
+3. Within that folder find and open `config.cfg` with a text editor
+4. Replace `ExternalLeaderboardURLs =` with `ExternalLeaderboardURLs = https://zlbb.faendir.com/om/game-api/<Submitter Name>`.  
 Make sure to fill in your submitter name!
-4. In the in-game settings, disable `Hermit Mode` if it is enabled.
+5. In the in-game settings, disable `Hermit Mode` if it is enabled.
 
 ### Usage
 
