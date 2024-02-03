@@ -9,7 +9,7 @@
 
 ### Setup
 
-1. Make sure your game is on the latest version (released on or after February 1st 2024)  
+1. Make sure your game is on the latest version (released on or after February 1st 2024). Launch and then close the game once.  
 **Note:** this means it will not work for modded installs currently, as modding requires an old build.
 2. Locate your game folder
     1. Steam: `C:\Users\<Username>\Documents\My Games\Opus Magnum\<Steam Id>\`
