@@ -3,7 +3,7 @@
 - [Windows](#windows)
   * [Setup](#setup)
   * [Usage](#usage)
-- [Linux/MacOS](#linux-macos)
+- [Linux/MacOS](#linuxmacos)
 
 ## Windows
 
